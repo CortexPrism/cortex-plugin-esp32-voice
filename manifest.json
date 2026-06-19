@@ -11,13 +11,21 @@
   "homepage": "https://cortexprism.io/marketplace/plugins/esp32-voice",
   "capabilities": ["tools", "network:fetch"],
   "tools": [
-    { "name": "esp32_connect", "description": "Connect to ESP32-S3 device", "params": [] },
+    {
+      "name": "esp32_connect",
+      "description": "Connect to ESP32-S3 device",
+      "params": []
+    },
     {
       "name": "esp32_configure_voice",
       "description": "Configure wake word and voice model",
       "params": []
     },
-    { "name": "esp32_send_command", "description": "Send command to device", "params": [] },
+    {
+      "name": "esp32_send_command",
+      "description": "Send command to device",
+      "params": []
+    },
     {
       "name": "esp32_receive_sensor",
       "description": "Receive sensor data from device",
@@ -26,5 +34,8 @@
   ],
   "dependencies": {},
   "peerDependencies": { "cortex": ">=1.0.0" },
-  "aiDisclosure": { "tools": ["Kilo (DeepSeek) — batch scaffold"], "humanReview": true }
+  "aiDisclosure": {
+    "tools": ["Kilo (DeepSeek) — batch scaffold"],
+    "humanReview": true
+  }
 }
