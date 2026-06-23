@@ -1,7 +1,7 @@
 {
   "name": "cortex-plugin-esp32-voice",
-  "version": "1.0.0",
-  "description": "Xiaozhi ESP32 Voice Agent — ESP32-S3 voice module integration for offline STT/TTS in IoT devices",
+  "version": "1.0.1",
+  "description": "Xiaozhi ESP32 Voice Agent \u2014 ESP32-S3 voice module integration for offline STT/TTS in IoT devices",
   "kind": "esm",
   "entryPoint": "mod.ts",
   "runtime": "deno",
@@ -9,7 +9,10 @@
   "license": "MIT",
   "repository": "https://github.com/CortexPrism/cortex-plugin-esp32-voice",
   "homepage": "https://cortexprism.io/marketplace/plugins/esp32-voice",
-  "capabilities": ["tools", "network:fetch"],
+  "capabilities": [
+    "tools",
+    "network:fetch"
+  ],
   "tools": [
     {
       "name": "esp32_connect",
@@ -33,9 +36,13 @@
     }
   ],
   "dependencies": {},
-  "peerDependencies": { "cortex": ">=1.0.0" },
+  "peerDependencies": {
+    "cortex": ">=0.51.0"
+  },
   "aiDisclosure": {
-    "tools": ["Kilo (DeepSeek) — batch scaffold"],
+    "tools": [
+      "Kilo (DeepSeek) \u2014 batch scaffold"
+    ],
     "humanReview": true
   }
 }
